@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $_SESSION['usuario_email'] = $usuario['email'];
             $_SESSION['usuario_rol'] = $usuario['rol'];
             
-            header('Location: index.php');
+            header('Location: dashboard.php');
             exit;
         } else {
             $error = 'Email o contraseña incorrectos';
